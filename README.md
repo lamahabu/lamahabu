@@ -5,7 +5,7 @@
 
 - 🔭 I’m a computer systems engineer.
 
-- 🌱 I’m currently learning **c#, .NET framework and Java script**
+- 🌱 I’m currently working as **Software engineer** & learning ** Product management**
 
 - 📫 How to reach me **lamaabothaher15@gmail.com**
 
