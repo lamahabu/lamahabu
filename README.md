@@ -3,7 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=lamahabu&label=Profile%20views&color=0e75b6&style=flat" alt="lamahabu" /> </p>
 
-- 🔭 I’m a Software engineer.
 
 - 🌱 I’m currently working as **Software engineer** & learning ** Product management**
 
